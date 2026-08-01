@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Codex Golden Reference Audit</Name>
+    <Assembly>C:\Users\User\OneDrive - taiwan20211120\00. Codex\Family\revit_automation\CodexGoldenReferenceAudit.dll</Assembly>
+    <AddInId>4FC128E7-0F6A-48CA-9F20-E0284DF89A51</AddInId>
+    <FullClassName>CodexGoldenReferenceAudit.App</FullClassName>
+    <VendorId>CODEX</VendorId>
+    <VendorDescription>Read-only Revit family audit</VendorDescription>
+  </AddIn>
+</RevitAddIns>

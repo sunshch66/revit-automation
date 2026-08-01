@@ -1,0 +1,7 @@
+﻿Autodesk.Revit.Exceptions.ArgumentException: One of the conditions for the inputs was not satisfied. Consult the documentation for requirements for each argument.
+   於 Autodesk.Revit.Creation.FamilyItemFactory.NewLinearDimension(View view, Line line, ReferenceArray references, DimensionType dimensionType)
+   於 Autodesk.Revit.Creation.FamilyItemFactory.NewLinearDimension(View view, Line line, ReferenceArray references)
+   於 Codex.KuenLing.BuildKuenLingChiller.CreateDrivingDimension(View view, Line line, String refA, String refB, String parameterName)
+   於 Codex.KuenLing.BuildKuenLingChiller.CreateReferenceFramework()
+   於 Codex.KuenLing.BuildKuenLingChiller.BuildFamily()
+   於 Codex.KuenLing.BuildKuenLingChiller.Run(UIApplication uiapp, String& message)

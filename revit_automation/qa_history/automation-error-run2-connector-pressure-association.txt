@@ -1,0 +1,6 @@
+﻿System.InvalidOperationException: 無法將連接器參數綁定至 Family Parameter：CW_Pressure_Drop
+   於 Codex.KuenLing.BuildKuenLingChiller.AssociateElementParameter(Element element, BuiltInParameter builtInParameter, String familyParameterName)
+   於 Codex.KuenLing.BuildKuenLingChiller.CreatePipeConnector(String name, Double x, Double y, Double z, PipeSystemType type, FlowDirectionType flow, Double lps, Double kpa, Int32 index)
+   於 Codex.KuenLing.BuildKuenLingChiller.CreateConnectors()
+   於 Codex.KuenLing.BuildKuenLingChiller.BuildFamily()
+   於 Codex.KuenLing.BuildKuenLingChiller.Run(UIApplication uiapp, String& message)

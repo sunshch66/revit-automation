@@ -1,0 +1,7 @@
+﻿Autodesk.Revit.Exceptions.InvalidOperationException: This dimension can not be labeled.
+   於 Autodesk.Revit.DB.Dimension.getLabelInternal(ElementId* )
+   於 Autodesk.Revit.DB.Dimension.get_FamilyLabel()
+   於 Codex.KuenLing.BuildKuenLingChiller.<ValidateReopenedFamily>b__22(Dimension x)
+   於 System.Linq.Enumerable.Count[TSource](IEnumerable`1 source, Func`2 predicate)
+   於 Codex.KuenLing.BuildKuenLingChiller.ValidateReopenedFamily(Application app, String path)
+   於 Codex.KuenLing.BuildKuenLingChiller.Run(UIApplication uiapp, String& message)

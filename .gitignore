@@ -1,0 +1,12 @@
+# Ignore everything by default — this folder mixes proprietary CAD files
+# (.rfa families, client submittal PDFs) with the revit_automation code.
+# Only the code project below is tracked.
+/*
+!.gitignore
+
+# Track the automation project
+!/revit_automation/
+!/revit_automation/**
+
+# ...but not its compiled build output
+revit_automation/*.dll

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>CodexKuenLingChillerAutoRun</Name>
+    <Assembly>C:\Users\User\OneDrive - taiwan20211120\00. Codex\Family\revit_automation\CodexKuenLing.dll</Assembly>
+    <AddInId>2D45473D-9B46-4FC6-9E75-8A0D9A43B77E</AddInId>
+    <FullClassName>Codex.KuenLing.AutoRunApplication</FullClassName>
+    <Text>Build KuenLing KLFW-240DV Chiller</Text>
+    <VendorId>Codex</VendorId>
+    <VendorDescription>OpenAI Codex Revit 2024 automation</VendorDescription>
+  </AddIn>
+</RevitAddIns>
